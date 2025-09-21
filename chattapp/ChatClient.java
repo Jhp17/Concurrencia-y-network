@@ -5,7 +5,7 @@ import java.net.*;
 
 public class ChatClient {
     public static void main(String[] args) throws Exception {
-        Socket socket = new Socket("192.168.101.76", 12345);
+        Socket socket = new Socket("localhost", 12345);
         BufferedReader input = new BufferedReader(new InputStreamReader(System.in));
         PrintWriter out = new PrintWriter(socket.getOutputStream(), true);
         BufferedReader in = new BufferedReader(new InputStreamReader(socket.getInputStream()));
@@ -32,4 +32,5 @@ public class ChatClient {
             out.println(text);
         }
     }
+
 }
